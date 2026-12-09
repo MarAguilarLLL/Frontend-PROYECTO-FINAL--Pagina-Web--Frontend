@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wahhab - Expert Heating & Air Conditioning</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="movil.css">
+</head>
+<body>
+
+    <div class="topbar">
+        <div class="topbar-container">
+            <div class="topbar-left">
+                <span><i class="fa-regular fa-clock"></i> Opening Time: 8:00am-5:00pm</span>
+                <span><i class="fa-solid fa-phone"></i> +088512381</span>
+                <span><i class="fa-regular fa-envelope"></i> info@gmail.com</span>
+            </div>
+            <div class="topbar-right">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-chrome"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="img/logo.png" alt="Wahhab Logo">
+            </div>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#inicio">Home <i class="fa-solid fa-chevron-down"></i></a></li>
+                    <li><a href="#servicios">Service</a></li>
+                    <li><a href="#nosotros">About</a></li>
+                    <li><a href="#galeria">Project</a></li>
+                    <li><a href="#equipo">Team</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contacto">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#" class="btn-search"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#" class="btn-quote" id="btn-modal">Get A Quote</a>
+            </div>
+            <div class="menu-btn" id="btn-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <h1 class="wow animate__animated animate__fadeInUp">Expert Heating & <span>Air</span><br>Conditioning Services</h1>
+            <p class="wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">Providing reliable AC repair, installation, and maintenance for your home. Keep your family comfortable all year round with our certified technicians.</p>
+            <div class="hero-btns wow animate__animated animate__fadeInUp" data-wow-delay="0.4s">
+                <a href="#servicios" class="btn-naranja">Our Services</a>
+                <a href="#contacto" class="btn-naranja">Book Appointment</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="quick-booking">
+        <div class="booking-container">
+            <h2>Quick Booking</h2>
+            <form id="form-booking" class="booking-form">
+                <div class="input-group">
+                    <input type="text" id="bk-nombre" placeholder="Your Name">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <div class="input-group">
+                    <input type="tel" id="bk-telefono" placeholder="Your Phone">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="input-group">
+                    <select id="bk-servicio">
+                        <option value="">Select Service</option>
+                        <option value="reparacion">AC Repair</option>
+                        <option value="instalacion">AC Installation</option>
+                        <option value="mantenimiento">Maintenance</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-naranja">Book Now</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="servicios" class="servicios">
+        <div class="titulo-seccion">
+            <span class="subtitulo">OUR SERVICES</span>
+            <h2>Expert Solutions for Your <span>Air</span><br>Conditioning Needs</h2>
+        </div>
+
+        <div id="carousel-servicios" class="carousel-wrapper">
+            <div class="slide-container">
+                <div class="slide">
+                    <img src="img/trabajo0.jpg" alt="Cooling Services">
+                    <div class="icono-flotante"><i class="fa-regular fa-building"></i></div>
+                    <div class="slide-info">
+                        <h3>Comercial HVAC</h3>
+                        <p>Scalable climate control solutions for warehouses, offices, and industrial buildings</p>
+                        <a href="#" class="read-more">READ MORE</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/trabajo1.jpg" alt="Cooling Services">
+                    <div class="icono-flotante"><i class="fa-regular fa-snowflake"></i></div>
+                    <div class="slide-info">
+                        <h3>Cooling Services</h3>
+                        <p>Installation and maintenance of high-efficiency cooling systems to keep your indoor spaces refreshing and comfortable.</p>
+                        <a href="#" class="read-more">READ MORE</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/trabajo2.jpg" alt="Maintenance & Repair">
+                    <div class="icono-flotante"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <div class="slide-info">
+                        <h3>Maintenance & Repair</h3>
+                        <p>Fast and reliable diagnostic services to fix leaks, broken compressors, and electrical issues in your HVAC units.</p>
+                        <a href="#" class="read-more">READ MORE</a>
+                    </div>
+                </div>
+                <div class="slide">
+                    <img src="img/trabajo3.jpg" alt="Heating Services">
+                    <div class="icono-flotante"><i class="fa-solid fa-fire"></i></div>
+                    <div class="slide-info">
+                        <h3>Heating Services</h3>
+                        <p>Comprehensive heating solutions including furnace repair and heat pump installations for those colder months.</p>
+                        <a href="#" class="read-more">READ MORE</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-indicators">
+                <div class="slide-indicator active" data-slideindex="0"></div>
+                <div class="slide-indicator" data-slideindex="1"></div>
+                <div class="slide-indicator" data-slideindex="2"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="brands">
+        <div class="brands-container">
+            <div class="brand-card wow animate__animated animate__zoomIn"><img src="img/logos1.jpg" alt="Brand 1"></div>
+            <div class="brand-card wow animate__animated animate__zoomIn" data-wow-delay="0.1s"><img src="img/logos2.jpg" alt="Brand 2"></div>
+            <div class="brand-card wow animate__animated animate__zoomIn" data-wow-delay="0.2s"><img src="img/logos3.jpg" alt="Brand 3"></div>
+            <div class="brand-card wow animate__animated animate__zoomIn" data-wow-delay="0.3s"><img src="img/logos4.jpg" alt="Brand 4"></div>
+            <div class="brand-card wow animate__animated animate__zoomIn" data-wow-delay="0.4s"><img src="img/logos5.jpg" alt="Brand 5"></div>
+        </div>
+    </section>
+
+    <section id="nosotros" class="about">
+        <div class="about-container">
+            <div class="about-texto">
+                <span class="subtitulo">ABOUT OUR COMPANY</span>
+                <h2>Providing Top-Rated <span>AC</span><br>Solutions for Comfort</h2>
+                <p class="destacado">With over a decade of experience, we specialize in diagnosing and repairing all types of air conditioning systems with precision and care.</p>
+                <p>Our team is dedicated to restoring your indoor air quality and temperature. Whether it's a minor tune-up or a complex industrial HVAC overhaul, we use state-of-the-art tools and genuine parts to ensure long-lasting results for every client.</p>
+
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <i class="fa-regular fa-circle-check"></i>
+                        <div>
+                            <span>9875</span>
+                            <p>Repairs Completed</p>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-regular fa-face-smile"></i>
+                        <div>
+                            <span>10245</span>
+                            <p>Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-bottom">
+                    <div class="founder">
+                        <img src="img/fundador.jpg" alt="Aas-Shahid">
+                        <div>
+                            <h4>Aas-Shahid</h4>
+                            <p>Co-Founder & Lead Tech</p>
+                        </div>
+                    </div>
+                    <div class="phone-card">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>+0088785452</h4>
+                            <p>Have a Question?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-imagenes">
+                <img src="img/tecnico.jpg" alt="Técnico" class="img1">
+                <a href="img/video_mantenimiento.mp4" class="play-btn" data-fancybox><i class="fa-solid fa-play"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="parallax-section">
+        <div class="parallax-overlay"></div>
+        <div class="parallax-content wow animate__animated animate__fadeIn">
+            <span class="subtitulo-blanco">24/7 EMERGENCY SUPPORT</span>
+            <h2>Fast & Reliable Support for Your AC<br>Repair Needs</h2>
+            <p>Is your AC acting up in the middle of the night? Our expert technicians are on standby around the clock to ensure your home stays cool and comfortable no matter when an issue arises.</p>
+            <a href="#contacto" class="btn-naranja">Get Instant Help</a>
+        </div>
+    </section>
+
+        <section id="ventajas" class="why-choose">
+        <div class="why-container">
+            <div class="why-texto">
+                <span class="subtitulo">WHY CHOOSE US</span>
+                <h2>The Trusted Name for Professional <span>AC</span> Repair & Service</h2>
+
+                <div class="why-item">
+                    <img src="img/ac.png" alt="HVAC Installation">
+                    <div>
+                        <h3>HVAC Installation</h3>
+                        <p>We provide seamless installation of energy-efficient AC units tailored to your home's specific cooling requirements.</p>
+                    </div>
+                </div>
+                <div class="why-item">
+                    <img src="img/calidad.png" alt="Indoor Air Quality">
+                    <div>
+                        <h3>Indoor Air Quality</h3>
+                        <p>Our filtration and cleaning services remove dust, allergens, and pollutants to keep your family breathing healthy air.</p>
+                    </div>
+                </div>
+                <div class="why-item">
+                    <img src="img/herramienta.png" alt="Expert Technicians">
+                    <div>
+                        <h3>Expert Technicians</h3>
+                        <p>Our team consists of certified specialists who undergo regular training to handle the latest cooling technologies.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="why-imagen">
+                <img src="img/tecnico.jpg" alt="Técnico Ilustración">
+            </div>
+        </div>
+    </section>
+
+        <section id="galeria" class="galeria">
+        <div class="titulo-seccion">
+            <span class="subtitulo">OUR PORTFOLIO</span>
+            <h2>Gallery of Our Recent <span>Heating</span> & Cooling<br>Projects</h2>
+        </div>
+
+        <div id="carousel-galeria" class="carousel-wrapper">
+            <div class="slide-container">
+                <div class="slide gallery-slide">
+                    <div class="gallery-item">
+                        <img src="img/trabajo0.jpg" alt="Central Heating">
+                        <div class="overlay-galeria">
+                            <div class="overlay-icons">
+                                <a href="img/trabajo0.jpg" data-fancybox="galeria"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                            <div class="overlay-text">
+                                <h3>CENTRAL HEATING</h3>
+                                <p>Warehouse Facility</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide gallery-slide">
+                    <div class="gallery-item">
+                        <img src="img/trabajo1.jpg" alt="AC Installation">
+                        <div class="overlay-galeria">
+                            <div class="overlay-icons">
+                                <a href="img/trabajo1.jpg" data-fancybox="galeria"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                            <div class="overlay-text">
+                                <h3>AC INSTALLATION</h3>
+                                <p>Residential Home</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide gallery-slide">
+                    <div class="gallery-item">
+                        <img src="img/trabajo2.jpg" alt="Maintenance">
+                        <div class="overlay-galeria">
+                            <div class="overlay-icons">
+                                <a href="img/trabajo2.jpg" data-fancybox="galeria"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                            <div class="overlay-text">
+                                <h3>MAINTENANCE</h3>
+                                <p>Office Building</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide gallery-slide">
+                    <div class="gallery-item">
+                        <img src="img/trabajo3.jpg" alt="Heating Services">
+                        <div class="overlay-galeria">
+                            <div class="overlay-icons">
+                                <a href="img/trabajo3.jpg" data-fancybox="galeria"><i class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href="#"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                            <div class="overlay-text">
+                                <h3>HEATING SERVICES</h3>
+                                <p>Industrial Site</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-buttons">
+                <!-- <a id="galeria-back" class="arrow"><i class="fa-solid fa-chevron-left"></i></a> -->
+                <!-- <a id="galeria-forward" class="arrow"><i class="fa-solid fa-chevron-right"></i></a> -->
+            </div>
+            <div class="slide-indicators">
+                <div class="slide-indicator active" data-slideindex="0"></div>
+                <div class="slide-indicator" data-slideindex="1"></div>
+            </div>
+        </div>
+    </section>
+
+        <section id="faq" class="faq">
+        <div class="faq-container">
+            <div class="faq-texto">
+                <span class="subtitulo">OUR FAQ</span>
+                <h2>Frequently <span>Asked</span><br>Questions</h2>
+
+                <div class="accordion-wrapper">
+                    <div class="accordion-item">
+                        <div class="accordion-title active">
+                            <h3>01. How often should I service my AC unit?</h3>
+                            <i class="fa-solid fa-chevron-down icon-arrow"></i>
+                        </div>
+                        <div class="accordion-content" style="display: block;">
+                            <p>For optimal performance and energy efficiency, we recommend a professional maintenance check at least once a year, preferably before the summer season begins.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-title">
+                            <h3>02. Why is my air conditioner leaking water?</h3>
+                            <i class="fa-solid fa-chevron-down icon-arrow"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>A clogged condensate drain line is the most common cause. It's best to turn off the unit and call a professional to clear the line and prevent water damage.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <div class="accordion-title">
+                            <h3>03. Can a dirty filter affect my cooling?</h3>
+                            <i class="fa-solid fa-chevron-down icon-arrow"></i>
+                        </div>
+                        <div class="accordion-content">
+                            <p>Yes, a dirty filter restricts airflow, making your system work harder and less efficiently. We recommend changing or cleaning it every 1-3 months.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="faq-mapa">
+                <img src="img/mapa.jpg" alt="Ubicación Wahhab">
+            </div>
+        </div>
+    </section>
+
+        <section id="testimonios" class="testimonios">
+        <div class="titulo-seccion">
+            <span class="subtitulo">TESTIMONIALS</span>
+            <h2>What Our Happy Clients Say<br>About Our <span>AC</span> Services</h2>
+        </div>
+
+        <div class="testimonios-container">
+
+            <div class="testimonios-imagen">
+                <img src="img/tecnico.jpg" alt="Técnico feliz">
+            </div>
+
+            <div class="testimonios-slider">
+                <ul class="rslides" id="slider-testimonios">
+                    <li>
+                        <div class="testimonial-quote">
+                            <img src="img/cliente1.jpg" alt="Cliente 1" class="testimonial-avatar">
+                            <p>"Excellent service! My AC broke down in the middle of a heatwave, and they arrived within the hour. The technician was professional and fixed the issue quickly at a very fair price."</p>
+                            <h4>MD. ABDUL HAMID</h4>
+                            <span>Home Owner</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="testimonial-quote">
+                            <img src="img/cliente3.jpg" alt="Cliente 2" class="testimonial-avatar">
+                            <p>"Woof woof."</p>
+                            <h4>Juanito</h4>
+                            <span>Perro</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+        <section id="equipo" class="team">
+        <div class="titulo-seccion">
+            <span class="subtitulo">OUR EXPERT TEAM</span>
+            <h2>Meet Our Professional <span>AC</span> &<br>Heating Specialists</h2>
+        </div>
+
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-img-wrapper">
+                    <img src="img/equipo1.jpg" alt="Abdul Hamid">
+                    <div class="team-overlay"></div>
+                    <div class="team-social">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="team-info">
+                    <h3>Abdul Hamid</h3>
+                    <p>AC Installation Expert</p>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-img-wrapper">
+                    <img src="img/equipo2.jpg" alt="Abdul Malik">
+                    <div class="team-overlay"></div>
+                    <div class="team-social">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="team-info">
+                    <h3>Abdul Malik</h3>
+                    <p>Senior Cooling Tech</p>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-img-wrapper">
+                    <img src="img/equipo3.jpg" alt="Abdul Basit">
+                    <div class="team-overlay"></div>
+                    <div class="team-social">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="team-info">
+                    <h3>Abdul Basit</h3>
+                    <p>Heating Specialist</p>
+                </div>
+            </div>
+
+            <div class="team-card">
+                <div class="team-img-wrapper">
+                    <img src="img/equipo4.jpg" alt="Abdul Akhir">
+                    <div class="team-overlay"></div>
+                    <div class="team-social">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="team-info">
+                    <h3>Abdul Akhir</h3>
+                    <p>Maintenance Lead</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <div class="newsletter-container">
+            <h2>Subscribe Today For<br>Newsletter</h2>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your Email" required>
+                <button type="submit"><i class="fa-regular fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <section id="blog" class="blog">
+        <div class="titulo-seccion">
+            <span class="subtitulo">RECENT NEWS</span>
+            <h2>Latest Tips & <span>Expert</span> Insights for<br>Your Home Comfort</h2>
+        </div>
+
+        <div class="blog-container">
+            <div class="blog-list">
+                <div class="blog-list-item">
+                    <img src="img/paso1.jpg" alt="Blog 1">
+                    <div>
+                        <h3>5 Signs Your AC Needs Immediate Repair</h3>
+                        <p><i class="fa-regular fa-calendar"></i> Mar 15, 2026 &nbsp; <i class="fa-regular fa-comment"></i> 12 &nbsp; <i class="fa-regular fa-eye"></i> 245</p>
+                    </div>
+                </div>
+                <div class="blog-list-item">
+                    <img src="img/paso2.jpg" alt="Blog 2">
+                    <div>
+                        <h3>How To Lower Your Heating Bills This Winter</h3>
+                        <p><i class="fa-regular fa-calendar"></i> Feb 28, 2026 &nbsp; <i class="fa-regular fa-comment"></i> 08 &nbsp; <i class="fa-regular fa-eye"></i> 189</p>
+                    </div>
+                </div>
+                <div class="blog-list-item">
+                    <img src="img/paso3.jpg" alt="Blog 3">
+                    <div>
+                        <h3>The Impact Of Air Filters On Indoor Health</h3>
+                        <p><i class="fa-regular fa-calendar"></i> Feb 10, 2026 &nbsp; <i class="fa-regular fa-comment"></i> 15 &nbsp; <i class="fa-regular fa-eye"></i> 312</p>
+                    </div>
+                </div>
+                <div class="blog-list-item">
+                    <img src="img/paso4.jpg" alt="Blog 4">
+                    <div>
+                        <h3>Upgrading To A Smart Thermostat In 2026</h3>
+                        <p><i class="fa-regular fa-calendar"></i> Jan 22, 2026 &nbsp; <i class="fa-regular fa-comment"></i> 24 &nbsp; <i class="fa-regular fa-eye"></i> 520</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="blog-featured">
+                <img src="img/trabajo2.jpg" alt="Featured Blog">
+                <h3>Why Professional HVAC Maintenance Is Essential</h3>
+                <p>Regular maintenance doesn't just prevent breakdowns; it extends the lifespan of your unit and ensures your warranty remains valid. Learn why annual checkups are the smartest investment for your home.</p>
+                <div class="blog-meta">
+                    <span>Date: Mar 01, 2026</span>
+                    <span>Author: Abdul Jabber</span>
+                    <span><i class="fa-regular fa-comment"></i> 1.2k</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section id="contacto" class="contact-section">
+        <div class="contact-container">
+
+            <div class="contact-col">
+                <h2>Get In <span>Touch</span></h2>
+                <p>Have an emergency or need a routine check-up? Send us a message and our expert team will get back to you shortly to restore your comfort.</p>
+
+                <form id="form-contacto" class="contact-form">
+                    <div class="form-row">
+                        <input type="text" id="c-nombre" placeholder="Your Name" required>
+                        <input type="email" id="c-email" placeholder="Your Email" required>
+                    </div>
+                    <input type="text" id="c-servicio" placeholder="Service Type (e.g. Repair, Installation)">
+                    <textarea id="c-mensaje" rows="5" placeholder="How can we help you?" required></textarea>
+                    <button type="submit" class="btn-naranja">Send Message</button>
+                </form>
+            </div>
+
+            <div class="contact-col">
+                <h2>Contact <span>Info</span></h2>
+                <p>We are available 24/7 for emergency repairs. Reach out to us through any of the following channels for immediate assistance.</p>
+
+                <div class="contact-info-list">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-house"></i></div>
+                        <div>
+                            <h4>Address Location</h4>
+                            <p>123 Cooling Lane, Rajshahi Division, Bangladesh</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Phone Number</h4>
+                            <p>+880 123 456 7890</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-regular fa-envelope"></i></div>
+                        <div>
+                            <h4>Mail Address</h4>
+                            <p>support@acservice.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Wahhab Company</h3>
+                <div class="footer-line"></div>
+                <p>We are available 24/7 for emergency repairs. Reach out to us through any of the following channels.</p>
+                <h4>Follow Us</h4>
+                <div class="footer-social">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-chrome"></i></a>
+                    <a href="#"><i class="fa-brands fa-behance"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <div class="footer-line"></div>
+                <ul>
+                    <li><a href="#"><i class="fa-solid fa-caret-right"></i> Get Stared</a></li>
+                    <li><a href="#"><i class="fa-solid fa-caret-right"></i> Our Team</a></li>
+                    <li><a href="#"><i class="fa-solid fa-caret-right"></i> About Us</a></li>
+                    <li><a href="#"><i class="fa-solid fa-caret-right"></i> Need Helps</a></li>
+                    <li><a href="#"><i class="fa-solid fa-caret-right"></i> Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Our Service</h3>
+                <div class="footer-line"></div>
+                <ul>
+                    <li><a href="#"><i class="fa-solid fa-caret-right"></i> Our Faq</a></li>
+                    <li><a href="#"><i class="fa-solid fa-caret-right"></i> Our Service</a></li>
+                    <li><a href="#"><i class="fa-solid fa-caret-right"></i> Our Course</a></li>
+                    <li><a href="#"><i class="fa-solid fa-caret-right"></i> Site Map</a></li>
+                    <li><a href="#"><i class="fa-solid fa-caret-right"></i> Our News</a></li>
+                </ul>
+            </div>
+                        <div class="footer-col">
+                <h3>Our Gallery</h3>
+                <div class="footer-line"></div>
+                <div class="footer-gallery">
+                    <a href="img/paso1.jpg" data-fancybox="galeria-footer">
+                        <img src="img/paso1.jpg" alt="Galeria 1">
+                    </a>
+                    <a href="img/paso2.jpg" data-fancybox="galeria-footer">
+                        <img src="img/paso2.jpg" alt="Galeria 2">
+                    </a>
+                    <a href="img/paso3.jpg" data-fancybox="galeria-footer">
+                        <img src="img/paso3.jpg" alt="Galeria 3">
+                    </a>
+                    <a href="img/trabajo0.jpg" data-fancybox="galeria-footer">
+                        <img src="img/trabajo0.jpg" alt="Galeria 4">
+                    </a>
+                    <a href="img/trabajo1.jpg" data-fancybox="galeria-footer">
+                        <img src="img/trabajo1.jpg" alt="Galeria 5">
+                    </a>
+                    <a href="img/trabajo2.jpg" data-fancybox="galeria-footer">
+                        <img src="img/trabajo2.jpg" alt="Galeria 6">
+                    </a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="creditos">
+        <p>Presentado por <strong>Mario Alberto Aguilar Jimenez :D</strong>
+    </div>
+
+    <div id="modal-promocion" class="modal-fondo">
+        <div class="modal-caja">
+            <span id="cerrar-modal" class="btn-cerrar">&times;</span>
+            <h2>Get A Quote</h2>
+            <p>Fill out the form below and we will contact you shortly.</p>
+            <form id="form-modal">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="tel" placeholder="Your Phone" required>
+                <button type="submit" class="btn-naranja">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <a href="#inicio" id="btn-subir" class="btn-subir"><i class="fa-solid fa-chevron-up"></i></a>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ResponsiveSlides.js/1.55/responsiveslides.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
